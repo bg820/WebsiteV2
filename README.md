@@ -47,8 +47,10 @@ The words and pictures live in `_data/home.json`:
   tall vases (1 = vase height, 0.5 = half). `"books": true` stands a piece on
   two little books; `"optional": true` hides it on phones.
 - `prints` — the four taped-up photos (filenames in `images/`).
-- `events` — the ticket stubs, numbered in order. `color` is `yolk`, `cobalt`,
-  `glory`, or `olive`. Add `"stamp": "Volun-<br>teer"` for an ink stamp or
+- `events` — the ticket stubs, oldest first (add new ones at the end). The page
+  shows them newest first, fading the older ones. `color` is `yolk`, `cobalt`,
+  `glory`, or `olive`. Add `"stamp": "Volun-<br>teer"` for a round ink stamp (add
+  `"stampStyle": "box"` for a boxed one instead) or
   `"ribbon": "2nd"` for a silver ribbon.
 
 New shelf pieces need a transparent PNG in `images/cutouts/`. On a Mac,

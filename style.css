@@ -425,7 +425,7 @@ a:focus-visible, button:focus-visible {
 
 /* ── You may have seen me at: ticket stubs ── */
 
-.stubs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
+.stubs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.1rem; }
 .stub {
   --bg: #f7dc85;
   position: relative;
@@ -435,7 +435,11 @@ a:focus-visible, button:focus-visible {
   background: var(--bg);
   border-radius: 6px;
   font-family: var(--mono);
-  transition: transform .25s;
+  /* Newest stub first; each older one is a little more faded, like it's been
+     sitting in a drawer. Hovering brings it back. */
+  opacity: max(.45, calc(1 - var(--age, 0) * .14));
+  filter: saturate(max(.35, calc(1 - var(--age, 0) * .18)));
+  transition: transform .25s, opacity .25s, filter .25s;
   /* the two half-circle notches at the tear line */
   -webkit-mask:
     radial-gradient(circle 9px at 0 calc(100% - 44px), #0000 98%, #000) left / 51% 100% no-repeat,
@@ -444,11 +448,12 @@ a:focus-visible, button:focus-visible {
     radial-gradient(circle 9px at 0 calc(100% - 44px), #0000 98%, #000) left / 51% 100% no-repeat,
     radial-gradient(circle 9px at 100% calc(100% - 44px), #0000 98%, #000) right / 51% 100% no-repeat;
 }
-.stub:nth-child(4n+1) { transform: rotate(-3deg); }
-.stub:nth-child(4n+2) { transform: rotate(2deg) translateY(12px); }
-.stub:nth-child(4n+3) { transform: rotate(-1deg); }
-.stub:nth-child(4n+4) { transform: rotate(3deg) translateY(6px); }
-.stub:hover { transform: rotate(0) translateY(-4px); }
+.stub:nth-child(5n+1) { transform: rotate(-3deg); }
+.stub:nth-child(5n+2) { transform: rotate(2deg) translateY(12px); }
+.stub:nth-child(5n+3) { transform: rotate(-1deg); }
+.stub:nth-child(5n+4) { transform: rotate(3deg) translateY(6px); }
+.stub:nth-child(5n+5) { transform: rotate(-2deg) translateY(10px); }
+.stub:hover, .stub:focus-visible { transform: rotate(0) translateY(-4px); opacity: 1; filter: none; }
 a.stub { color: inherit; text-decoration: none; }
 a.stub:focus-visible { outline-offset: 3px; }
 .stub .main { padding: 1rem 1.1rem .7rem; }
@@ -479,7 +484,7 @@ a.stub:hover .out { transform: translate(2px, -2px); }
   position: absolute;
   left: 50%;
   bottom: 13px;
-  margin-left: -16px;
+  margin-left: -28px;
   display: grid;
   place-items: center;
   width: 56px;
@@ -493,6 +498,27 @@ a.stub:hover .out { transform: translate(2px, -2px); }
   text-transform: uppercase;
   transform: rotate(-14deg);
   opacity: .82;
+}
+
+/* A boxed, double-ruled stamp in cobalt ink, at the right just above the
+   tear line: a different kind of stamp from the round volunteer one. */
+.ink-stamp.box {
+  left: auto;
+  right: 6px;
+  bottom: 50px;
+  margin-left: 0;
+  width: auto;
+  height: auto;
+  padding: .3rem .5rem .25rem;
+  border: 4px double var(--cobalt);
+  border-radius: 3px;
+  color: var(--cobalt);
+  font-size: .82rem;
+  font-weight: 500;
+  letter-spacing: .1em;
+  transform: rotate(-7deg);
+  opacity: .85;
+  mix-blend-mode: multiply;
 }
 
 /* A silver ribbon for placing, with a glint across the stub on hover. */

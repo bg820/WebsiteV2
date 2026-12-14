@@ -1,5 +1,5 @@
 {
-  "tagline": "Engineer building the systems that allow for impactful work. Also: pots, photos, and noticing small things.",
+  "tagline": "Engineer building the systems that allow for impactful work.",
 
   "photo": {
     "file": "bryce-laughing.jpg",
@@ -8,15 +8,15 @@
   },
 
   "currently": {
-    "headline": "Settling into Berkeley and finding cool humans.",
-    "body": "New in town and looking for people to walk, talk, and throw pots with. Say hi!"
+    "headline": "Managing operations at Cambrian.",
+    "body": "Keeping things running smoothly so the team can focus on the work. Always happy to meet new people. Say hi!"
   },
 
   "interests": [
     { "label": "AI safety", "url": "https://safe.ai/work/statement-on-ai-extinction-risk" },
     { "label": "AIS hiring snapshot", "url": "https://bg820.github.io/ais-hiring-snapshot", "note": "I made this", "sub": true },
     { "label": "Effective altruism", "url": "https://www.effectivealtruism.org/articles/introduction-to-effective-altruism" },
-    { "label": "Veganism", "url": "https://80000hours.org/problem-profiles/factory-farming/" },
+    { "label": "Animal welfare", "url": "https://80000hours.org/problem-profiles/factory-farming/" },
     { "label": "Yoga" }
   ],
 
@@ -29,16 +29,17 @@
   ],
 
   "prints": [
-    { "file": "photo-9.jpg", "alt": "A cat asleep on top of an arcade machine", "caption": "shop cat, off duty" },
+    { "file": "photo-9.jpg", "alt": "A cat asleep on top of an arcade machine", "caption": "shop cat" },
     { "file": "photo-8.jpg", "alt": "An old fridge left out on a lawn", "caption": "gently used fridge" },
     { "file": "photo-22.jpg", "alt": "Self-portrait in a round traffic mirror", "caption": "me in a mirror" },
-    { "file": "photo-17.jpg", "alt": "A corner fruit stand under a white awning", "caption": "fruit stand, rush hour" }
+    { "file": "photo-17.jpg", "alt": "A corner fruit stand under a white awning", "caption": "fruit stand during rush hour" }
   ],
 
   "events": [
     { "kind": "Conference", "name": "Manifest 2026", "url": "https://manifest.is/", "dates": "Jun 12–14", "place": "Lighthaven, Berkeley", "role": "Admit one", "color": "yolk" },
     { "kind": "Conference", "name": "EAGx Berkeley", "url": "https://www.effectivealtruism.org/ea-global/events/eagxberkeley-2026", "dates": "Aug 21–23", "place": "Lighthaven, Berkeley", "role": "Crew", "color": "cobalt", "stamp": "Volun-<br>teer" },
     { "kind": "Conference", "name": "AGI.WTF", "url": "https://www.agi.wtf/", "dates": "Sep 22–23", "place": "Lighthaven, Berkeley", "role": "Admit one", "color": "glory" },
-    { "kind": "Hackathon", "name": "BlueDot Hackathon", "url": "https://hackpack.fly.dev/", "dates": "Sep 26–27 · won 2nd place!", "role": "Hacker", "color": "olive", "ribbon": "2nd" }
+    { "kind": "Hackathon", "name": "BlueDot Hackathon", "url": "https://hackpack.fly.dev/", "dates": "Sep 26–27 · won 2nd place!", "role": "Hacker", "color": "olive", "ribbon": "2nd" },
+    { "kind": "Forum", "name": "AI Horizons Forum", "url": "https://www.aihorizonsforum.org/", "dates": "Dec 12–13", "place": "Marriott Marquis, SF", "role": "Crew", "color": "yolk", "stamp": "Contracted", "stampStyle": "box" }
   ]
 }
